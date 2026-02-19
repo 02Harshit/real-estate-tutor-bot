@@ -1,0 +1,20 @@
+[
+  {
+    "property_id": "P101",
+    "location": "Indore",
+    "price": 7500000,
+    "carpet_area_sqft": 1200,
+    "property_type": "Apartment",
+    "legal_status": "RERA Approved",
+    "expected_rent": 25000
+  },
+  {
+    "property_id": "P102",
+    "location": "Bhopal",
+    "price": 5200000,
+    "carpet_area_sqft": 950,
+    "property_type": "Independent House",
+    "legal_status": "Not RERA Approved",
+    "expected_rent": 18000
+  }
+]
